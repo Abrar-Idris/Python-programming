@@ -11,10 +11,11 @@
 # print(str1[:5])
 # print(str1[5:])
 
-# slicing [negative index]
-
+# slicing [negative index] backword counting 
 str2 ="Apple"
 print(str2[-5:-2])
+
+
 
 
 
