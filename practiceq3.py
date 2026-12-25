@@ -8,5 +8,6 @@
 
 #Q2. WAP to find the occurence of "$" in a String
 
-str1 ="find th $ sign in this setance $"
-print(str1.count('$'))
+# str1 ="find th $ sign in this setance $"
+# print(str1.count('$'))
+
