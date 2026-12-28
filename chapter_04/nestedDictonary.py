@@ -10,4 +10,6 @@ student = {
 # print(student)
 # call nested data
 print(student["subject"]["chem"])
+
+# get all keys
 print(student.keys())
