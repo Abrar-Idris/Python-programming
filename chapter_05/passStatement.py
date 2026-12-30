@@ -1,0 +1,7 @@
+# pass is a null statement that does nothing.
+# it is used as a placeholder for future code
+
+
+for el in range(5):
+    pass
+print("some useful work")
